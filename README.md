@@ -17,6 +17,11 @@ repository contains no analysis code of its own. It ships:
   pipeline uses, with defaults matching the exact values the published
   analyses ran with.
 
+## Versioned reanalyses of the supplementary data
+
+- [Retained FASTA statistics and corrected Fig. S10 overlays](corrections/fasta-statistics-v1/README.md) for the 5,821 assemblies in Table S1.
+- [Accession membership of Tables S1, S2 and S4](corrections/cohort-v1/README.md), including the recorded exclusion reason for each of the 147 assemblies omitted from S2.
+
 ## Quickstart
 
 ```sh
